@@ -9,8 +9,8 @@
       catalogueLabel:"El catálogo",gamesTitle:"Mis videojuegos",all:"Todos",racing:"Carreras",
       available:"Disponible",soon:"Próximamente",dev:"En desarrollo",jrpg:"JRPG",
       downloadLabel:"Centro de descargas",downloadTitle:"Juega a tu manera.",
-      downloadDescription:"Juega a Distrito Financiero en itch.io. La descarga directa de la versión HTML 4.0.2 está pendiente de publicación.",
-      itchLabel:"Jugar en itch.io",itchSub:"Edición pública · Navegador",directPending:"Descargas directas: pendientes de publicación.", direct:"Descargar HTML", checksum:"SHA-256", saveNote:"Si cambias de versión o carpeta, exporta una copia de tu partida antes de abrir el archivo.",
+      downloadDescription:"Descarga gratis Distrito Financiero 4.0.2 (HTML) desde Google Drive o juega en itch.io.",
+      itchLabel:"Jugar en itch.io",itchSub:"Edición pública · Navegador",directPending:"Descargas directas: pendientes de publicación.", direct:"Descargar gratis", checksum:"SHA-256", saveNote:"Si cambias de versión o carpeta, exporta una copia de tu partida antes de abrir el archivo.",
       aboutLabel:"Sobre mí",aboutTitle:"Soy ÁlvaroRPG.",aboutText:"Creo videojuegos independientes inspirados en la esencia de los clásicos: sistemas de combate por turnos, exploración, mundos con personalidad y conducción arcade. Cada proyecto es una oportunidad para seguir aprendiendo, pulir los detalles y compartir lo que me gusta jugar.",
       footer:"© 2026 ÁlvaroRPG · Desarrollo independiente",backTop:"Volver arriba ↑",close:"Cerrar",more:"Ver detalles",
       devNote:"Aún no hay edición pública descargable.",gallery:"Galería del proyecto",view:"Ver"
@@ -23,8 +23,8 @@
       catalogueLabel:"The catalogue",gamesTitle:"My games",all:"All",racing:"Racing",
       available:"Available",soon:"Coming soon",dev:"In development",jrpg:"JRPG",
       downloadLabel:"Download centre",downloadTitle:"Play your way.",
-      downloadDescription:"Play Distrito Financiero on itch.io. The direct HTML 4.0.2 download is awaiting publication.",
-      itchLabel:"Play on itch.io",itchSub:"Public edition · Browser",directPending:"Direct downloads: awaiting publication.",direct:"Download HTML",checksum:"SHA-256",saveNote:"If you change versions or folders, export a copy of your save before opening the file.",
+      downloadDescription:"Download Distrito Financiero 4.0.2 (HTML) for free from Google Drive or play on itch.io.",
+      itchLabel:"Play on itch.io",itchSub:"Public edition · Browser",directPending:"Direct downloads: awaiting publication.",direct:"Free download",checksum:"SHA-256",saveNote:"If you change versions or folders, export a copy of your save before opening the file.",
       aboutLabel:"About",aboutTitle:"I'm ÁlvaroRPG.",aboutText:"I make independent games inspired by the spirit of the classics: turn-based combat, exploration, worlds with personality and arcade driving. Every project is a chance to keep learning, refine the details and share what I love to play.",
       footer:"© 2026 ÁlvaroRPG · Independent game development",backTop:"Back to top ↑",close:"Close",more:"View details",
       devNote:"No public downloadable edition yet.",gallery:"Project gallery",view:"View"
