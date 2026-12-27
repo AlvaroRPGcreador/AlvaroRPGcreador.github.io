@@ -16,9 +16,9 @@ window.PORTFOLIO = [
     long:{es:"Un contrato de trabajo aparentemente corriente te lleva a recorrer una ciudad dominada por el poder financiero. Explora sus oficinas, descubre personajes singulares y enfrenta enemigos insólitos en un RPG de combate por turnos, con humor y crítica social.",en:"A seemingly ordinary job draws you into a city governed by financial power. Explore corporate offices, meet unusual characters and battle unlikely enemies in a turn-based RPG with humor and social satire."},
     details:{es:["Combate por turnos","Pixel art","Dos finales","Versión 4.0.2 · HTML"],en:["Turn-based combat","Pixel art","Two endings","Version 4.0.2 · HTML"]},
     platform:{es:"Navegador · Windows · Android",en:"Browser · Windows · Android"},
-    note:{es:"Capturas de la edición remasterizada. La descarga HTML de la versión 4.0.2 se incorporará en breve.",en:"Screenshots from the remastered edition. The version 4.0.2 HTML download will be added shortly."},
+    note:{es:"Capturas de la edición remasterizada. La versión HTML 4.0.2 está disponible gratis en Google Drive.",en:"Screenshots from the remastered edition. The version 4.0.2 HTML download is available for free on Google Drive."},
     itch:"https://alvarorpg.itch.io/distrito-financiero", trailer:"https://youtu.be/3JRIhJAByaY?is=YLY3Of5ouQv8O5cW",
-    releases:[]
+    releases:[{platform:"HTML · Google Drive",version:"4.0.2",url:"https://drive.google.com/uc?export=download&id=14wBzJRcY-j7pBs2H3SScWiHycHhbnQ2M"}]
   },
   {
     id:"linea",title:"Linea Sol: Arcade Racing",genre:"racing",status:"soon",featured:true,
