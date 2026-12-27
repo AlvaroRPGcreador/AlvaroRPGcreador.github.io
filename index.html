@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÁlvaroRPG — Videojuegos independientes</title>
+  <meta name="description" content="ÁlvaroRPG. Videojuegos independientes con espíritu clásico: Distrito Financiero, Linea Sol: Arcade Racing y nuevos JRPG.">
+  <meta name="theme-color" content="#11131b">
+  <meta property="og:title" content="ÁlvaroRPG — Videojuegos independientes">
+  <meta property="og:description" content="Descubre Distrito Financiero, Linea Sol y próximos proyectos.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+<header class="header">
+  <div class="shell nav">
+    <a class="brand" href="#inicio" aria-label="ÁlvaroRPG">
+      <span class="brand-mark" aria-hidden="true">A<span>R</span></span><span>Álvaro<span class="brand-accent">RPG</span></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#juegos" data-t="navGames">Juegos</a>
+      <a href="#descargas" data-t="navDownloads">Descargas</a>
+      <a href="#sobre-mi" data-t="navAbout">Sobre mí</a>
+    </nav>
+    <div class="langs" aria-label="Idioma / Language">
+      <button data-lang="es" type="button" aria-pressed="true">ES</button>
+      <button data-lang="en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="inicio">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span><span data-t="eyebrow">Desarrollo independiente</span></p>
+        <h1 data-t="heroTitle">Juegos con<br>alma clásica<span class="accent">.</span></h1>
+        <p class="hero-description" data-t="heroDescription">Historias, mundos y carreteras creados desde la pasión por los JRPG de antaño y la velocidad arcade.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#juegos" data-t="explore">Descubrir juegos <span aria-hidden="true">↗</span></a>
+          <a class="btn secondary" href="#trailer" data-t="trailerButton">Ver tráiler</a>
+        </div>
+      </div>
+      <button class="hero-art" type="button" data-project="distrito" aria-label="Ver Distrito Financiero">
+        <img src="assets/distrito-cover.webp" alt="Portada oficial de Distrito Financiero">
+        <div class="hero-art-caption"><span><span class="status available" data-t="available">Disponible</span><strong>Distrito Financiero</strong></span><span class="arrow" aria-hidden="true">↗</span></div>
+      </button>
+    </div>
+  </section>
+  <section class="section shell" id="juegos">
+    <div class="section-heading">
+      <div><p class="eyebrow accent" data-t="catalogueLabel">El catálogo</p><h2 data-t="gamesTitle">Mis videojuegos</h2></div>
+      <div class="filters" aria-label="Género / Genre">
+        <button type="button" data-filter="all" aria-pressed="true" data-t="all">Todos</button>
+        <button type="button" data-filter="jrpg" aria-pressed="false">JRPG</button>
+        <button type="button" data-filter="racing" aria-pressed="false" data-t="racing">Carreras</button>
+      </div>
+    </div>
+    <div id="game-grid" class="game-grid" aria-live="polite"></div>
+  </section>
+  <section class="trailer-section section shell" id="trailer">
+    <div class="section-heading trailer-heading">
+      <div><p class="eyebrow accent" data-t="trailerLabel">Distrito Financiero</p><h2 data-t="trailerTitle">Tráiler oficial</h2></div>
+      <a class="btn secondary" href="https://youtu.be/3JRIhJAByaY?is=YLY3Of5ouQv8O5cW" target="_blank" rel="noopener noreferrer" data-t="watchYouTube">Ver en YouTube ↗</a>
+    </div>
+    <div class="trailer-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/3JRIhJAByaY" title="Tráiler oficial de Distrito Financiero" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </section>
+  <section class="download-band section" id="descargas">
+    <div class="shell download-layout">
+      <div>
+        <p class="eyebrow accent" data-t="downloadLabel">Centro de descargas</p>
+        <h2 data-t="downloadTitle">Juega a tu manera.</h2>
+        <p class="muted" data-t="downloadDescription">Juega a Distrito Financiero en itch.io. La descarga directa de la versión HTML 4.0.2 está pendiente de publicación.</p>
+      </div>
+      <div class="download-list" id="download-list"></div>
+    </div>
+  </section>
+  <section class="section shell about" id="sobre-mi">
+    <div class="about-mark" aria-hidden="true">A<span>R</span></div>
+    <div>
+      <p class="eyebrow accent" data-t="aboutLabel">Sobre mí</p>
+      <h2 data-t="aboutTitle">Soy ÁlvaroRPG.</h2>
+      <p class="muted" data-t="aboutText">Creo videojuegos independientes inspirados en la esencia de los clásicos: sistemas de combate por turnos, exploración, mundos con personalidad y conducción arcade. Cada proyecto es una oportunidad para seguir aprendiendo, pulir los detalles y compartir lo que me gusta jugar.</p>
+      <div class="socials">
+        <a href="https://alvarorpg.itch.io/" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/AlvaroRPGcreador" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+  <a class="brand small" href="#inicio"><span class="brand-mark" aria-hidden="true">A<span>R</span></span><span>Álvaro<span class="brand-accent">RPG</span></span></a>
+  <span data-t="footer">© 2026 ÁlvaroRPG · Desarrollo independiente</span>
+  <a href="#inicio" data-t="backTop">Volver arriba ↑</a>
+</div></footer>
+<dialog id="project-modal" aria-labelledby="modal-title">
+  <div id="modal-content"></div>
+  <form method="dialog"><button class="close" aria-label="Cerrar / Close" type="submit">×</button></form>
+</dialog>
+<noscript><div class="shell noscript">Distrito Financiero: <a href="https://alvarorpg.itch.io/distrito-financiero">jugar en itch.io</a>. Activa JavaScript para explorar todo el catálogo.</div></noscript>
+</body>
+</html>
