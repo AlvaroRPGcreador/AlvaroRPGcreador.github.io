@@ -4,12 +4,12 @@
     es:{
       skip:"Saltar al contenido",navGames:"Juegos",navDownloads:"Descargas",navAbout:"Sobre mí",
       eyebrow:"Desarrollo independiente",heroTitle:"Juegos con<br>alma clásica<span class='accent'>.</span>",
-      heroDescription:"Historias, mundos y carreteras creados desde la pasión por los JRPG de antaño y la velocidad arcade.",
+      heroDescription:"Derrapa bajo la lluvia de Londres y corre entre las luces de Singapur. Prueba gratis la demo de Línea Sol 2 para Windows.",
       explore:"Descubrir juegos <span aria-hidden='true'>↗</span>",downloadsButton:"Descargas",trailerButton:"Ver tráiler",trailerLabel:"Distrito Financiero",trailerTitle:"Tráiler oficial",watchYouTube:"Ver en YouTube ↗",
       catalogueLabel:"El catálogo",gamesTitle:"Mis videojuegos",all:"Todos",racing:"Carreras",
-      available:"Disponible",soon:"Próximamente",dev:"En desarrollo",jrpg:"JRPG",
+      dfTrailer:"Tráiler de Distrito Financiero",demo:"Demo gratis",demoButton:"Descargar demo en itch.io",demoSub:"Demo gratis · Windows · 160 MB",available:"Disponible",soon:"Próximamente",dev:"En desarrollo",jrpg:"JRPG",
       downloadLabel:"Centro de descargas",downloadTitle:"Juega a tu manera.",
-      downloadDescription:"Descarga gratis Distrito Financiero 4.0.2 (HTML) desde Google Drive o juega en itch.io.",
+      downloadDescription:"Prueba la demo de Línea Sol 2 para Windows o juega gratis a Distrito Financiero.",
       itchLabel:"Jugar en itch.io",itchSub:"Edición pública · Navegador",directPending:"Descargas directas: pendientes de publicación.", direct:"Descargar gratis", checksum:"SHA-256", saveNote:"Si cambias de versión o carpeta, exporta una copia de tu partida antes de abrir el archivo.",
       aboutLabel:"Sobre mí",aboutTitle:"Soy ÁlvaroRPG.",aboutText:"Creo videojuegos independientes inspirados en la esencia de los clásicos: sistemas de combate por turnos, exploración, mundos con personalidad y conducción arcade. Cada proyecto es una oportunidad para seguir aprendiendo, pulir los detalles y compartir lo que me gusta jugar.",
       footer:"© 2026 ÁlvaroRPG · Desarrollo independiente",backTop:"Volver arriba ↑",close:"Cerrar",more:"Ver detalles",
@@ -18,12 +18,12 @@
     en:{
       skip:"Skip to content",navGames:"Games",navDownloads:"Downloads",navAbout:"About",
       eyebrow:"Independent game development",heroTitle:"Games with<br>a classic soul<span class='accent'>.</span>",
-      heroDescription:"Stories, worlds and roads born from a love of classic JRPGs and arcade speed.",
+      heroDescription:"Drift through rainy London and race under the lights of Singapore. Try the free Windows demo of Línea Sol 2.",
       explore:"Explore games <span aria-hidden='true'>↗</span>",downloadsButton:"Downloads",trailerButton:"Watch trailer",trailerLabel:"Distrito Financiero",trailerTitle:"Official trailer",watchYouTube:"Watch on YouTube ↗",
       catalogueLabel:"The catalogue",gamesTitle:"My games",all:"All",racing:"Racing",
-      available:"Available",soon:"Coming soon",dev:"In development",jrpg:"JRPG",
+      dfTrailer:"Distrito Financiero trailer",demo:"Free demo",demoButton:"Download demo on itch.io",demoSub:"Free demo · Windows · 160 MB",available:"Available",soon:"Coming soon",dev:"In development",jrpg:"JRPG",
       downloadLabel:"Download centre",downloadTitle:"Play your way.",
-      downloadDescription:"Download Distrito Financiero 4.0.2 (HTML) for free from Google Drive or play on itch.io.",
+      downloadDescription:"Try the Windows demo of Línea Sol 2 or play Distrito Financiero for free.",
       itchLabel:"Play on itch.io",itchSub:"Public edition · Browser",directPending:"Direct downloads: awaiting publication.",direct:"Free download",checksum:"SHA-256",saveNote:"If you change versions or folders, export a copy of your save before opening the file.",
       aboutLabel:"About",aboutTitle:"I'm ÁlvaroRPG.",aboutText:"I make independent games inspired by the spirit of the classics: turn-based combat, exploration, worlds with personality and arcade driving. Every project is a chance to keep learning, refine the details and share what I love to play.",
       footer:"© 2026 ÁlvaroRPG · Independent game development",backTop:"Back to top ↑",close:"Close",more:"View details",
@@ -66,7 +66,7 @@
         const size=r.sizeBytes?" · "+(r.sizeBytes/1000000).toLocaleString(lang,{minimumFractionDigits:1,maximumFractionDigits:1})+" MB":"";
         items.push('<div class="download-item"><div><div class="download-title">'+esc(g.title)+'</div><div class="download-sub">'+esc(r.platform+" · "+r.version+size)+'</div>'+(r.sha256?'<details class="download-sub"><summary>'+esc(t("checksum"))+'</summary><code style="overflow-wrap:anywhere">'+esc(r.sha256)+'</code></details>':"")+'</div>'+releaseBtn(r)+'</div>');
       }
-      if(g.itch){items.push('<div class="download-item"><div><div class="download-title">'+esc(g.title)+'</div><div class="download-sub">'+esc(t("itchSub"))+'</div></div><a class="btn secondary" href="'+esc(safeURL(g.itch))+'" target="_blank" rel="noopener noreferrer">'+esc(t("itchLabel"))+' <span aria-hidden="true">↗</span></a></div>');}
+      if(g.itch){items.push('<div class="download-item"><div><div class="download-title">'+esc(g.title)+'</div><div class="download-sub">'+esc(t(g.status==="demo"?"demoSub":"itchSub"))+'</div></div><a class="btn secondary" href="'+esc(safeURL(g.itch))+'" target="_blank" rel="noopener noreferrer">'+esc(t(g.status==="demo"?"demoButton":"itchLabel"))+' <span aria-hidden="true">↗</span></a></div>');}
     }
     items.push('<div class="download-note">'+esc(t(direct?"saveNote":"directPending"))+'</div>');
     $("#download-list").innerHTML=items.join("");
@@ -81,7 +81,7 @@
       '<p class="notice">'+esc(tr(g.note))+'</p><div class="detail-points">'+tr(g.details).map(x=>'<span>'+esc(x)+'</span>').join("")+'</div>'+
       '<div class="modal-actions">'+(g.releases||[]).map(releaseBtn).join("")+
       (g.trailer?'<a class="btn secondary" href="'+esc(safeURL(g.trailer))+'" target="_blank" rel="noopener noreferrer">'+esc(t("trailerButton"))+' ↗</a>':"")+
-      (g.itch?'<a class="btn secondary" href="'+esc(safeURL(g.itch))+'" target="_blank" rel="noopener noreferrer">'+esc(t("itchLabel"))+' ↗</a>':"")+
+      (g.itch?'<a class="btn secondary" href="'+esc(safeURL(g.itch))+'" target="_blank" rel="noopener noreferrer">'+esc(t(g.status==="demo"?"demoButton":"itchLabel"))+' ↗</a>':"")+
       (!g.itch&&!g.releases.some(r=>releaseHref(r))?'<span class="notice">'+esc(t("devNote"))+'</span>':"")+'</div></div>';
     $(".close").setAttribute("aria-label",t("close"));
   }
@@ -90,8 +90,8 @@
     document.title=lang==="es"?"ÁlvaroRPG — Videojuegos independientes":"ÁlvaroRPG — Independent games";
     document.querySelectorAll("[data-t]").forEach(el=>{const key=el.dataset.t;if(htmlText.has(key))el.innerHTML=t(key);else el.textContent=t(key);});
     document.querySelectorAll("[data-lang]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.lang===lang)));
-    $(".hero-art").setAttribute("aria-label",t("view")+" Distrito Financiero");
-    $(".hero-art img").alt=lang==="es"?"Portada oficial de Distrito Financiero":"Official Distrito Financiero cover";
+    $(".hero-art").setAttribute("aria-label",t("view")+" Línea Sol 2");
+    $(".hero-art img").alt=tr(games.find(g=>g.id==="linea2").images[0]);
     $("nav").setAttribute("aria-label",lang==="es"?"Navegación principal":"Main navigation");
     $(".trailer-frame iframe").title=lang==="es"?"Tráiler oficial de Distrito Financiero":"Official Distrito Financiero trailer";
     try{localStorage.setItem("alvarorpg-language",lang)}catch{}

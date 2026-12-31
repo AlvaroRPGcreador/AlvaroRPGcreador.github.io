@@ -43,11 +43,11 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(48px,6.1vw,83px);letter-spacing:-.065em;l
 .secondary{background:transparent;color:var(--text);border-color:#676875}
 .secondary:hover{background:#ffffff0d}
 .hero-art{position:relative;background:#1b1924;border:1px solid #fff2;border-radius:16px;padding:0;overflow:hidden;text-align:left;box-shadow:0 18px 70px #0007;max-width:530px;width:100%;justify-self:end}
-.hero-art img{height:auto;aspect-ratio:630/500;object-fit:contain}
+.hero-art img{height:auto;aspect-ratio:16/9;object-fit:contain}
 .hero-art-caption{padding:16px 21px;display:flex;align-items:center;justify-content:space-between;background:#1a1b24;border-top:1px solid #ffffff1a}
 .hero-art-caption strong{display:block;font-size:19px}
 .status{display:inline-flex;align-items:center;gap:6px;border-radius:5px;font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:770;padding:4px 8px;line-height:1.2}
-.status.available{background:#193627;color:#a6e7ba}
+.status.available,.status.demo{background:#193627;color:#a6e7ba}
 .status.soon{background:#392f20;color:#ffda9d}
 .status.dev{background:#292c3d;color:#c5c6e7}
 .hero-art-caption .status{margin-bottom:5px}

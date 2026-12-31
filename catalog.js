@@ -5,20 +5,30 @@
  */
 window.PORTFOLIO = [
   {
-    id:"distrito", title:"Distrito Financiero", genre:"jrpg", status:"available", featured:true,
-    image:"assets/distrito-combate.webp", images:[
-      {src:"assets/distrito-combate.webp",es:"Combate por turnos",en:"Turn-based combat"},
-      {src:"assets/distrito-ciudad.webp",es:"Exploración del distrito",en:"Exploring the district"},
-      {src:"assets/distrito-interior.webp",es:"Interiores y terminales",en:"Interiors and terminals"},
-      {src:"assets/distrito-cover.webp",es:"Portada",en:"Cover art"}
+    id:"linea2", title:"Línea Sol 2", genre:"racing", status:"demo", featured:true,
+    itch:"https://alvarorpg.itch.io/linea-sol-2-arcade-racing",
+    image:"assets/linea2-singapur.webp", images:[
+      {src:"assets/linea2-singapur.webp",es:"Curva junto a las gradas de Singapur de noche",en:"A night bend by the grandstands in Singapore"},
+      {src:"assets/linea2-londres.webp",es:"Asfalto mojado junto a la fuente de Londres",en:"Wet tarmac by the fountain in London"}
     ],
-    short:{es:"Una sátira RPG sobre las finanzas y la burocracia en una ciudad pixel art.",en:"A satirical pixel-art RPG about finance and bureaucracy."},
-    long:{es:"Un contrato de trabajo aparentemente corriente te lleva a recorrer una ciudad dominada por el poder financiero. Explora sus oficinas, descubre personajes singulares y enfrenta enemigos insólitos en un RPG de combate por turnos, con humor y crítica social.",en:"A seemingly ordinary job draws you into a city governed by financial power. Explore corporate offices, meet unusual characters and battle unlikely enemies in a turn-based RPG with humor and social satire."},
-    details:{es:["Combate por turnos","Pixel art","Dos finales","Versión 4.0.2 · HTML"],en:["Turn-based combat","Pixel art","Two endings","Version 4.0.2 · HTML"]},
-    platform:{es:"Navegador · Windows · Android",en:"Browser · Windows · Android"},
-    note:{es:"Capturas de la edición remasterizada. La versión HTML 4.0.2 está disponible gratis en Google Drive.",en:"Screenshots from the remastered edition. The version 4.0.2 HTML download is available for free on Google Drive."},
-    itch:"https://alvarorpg.itch.io/distrito-financiero", trailer:"https://youtu.be/3JRIhJAByaY?is=YLY3Of5ouQv8O5cW",
-    releases:[{platform:"HTML · Google Drive",version:"4.0.2",url:"https://drive.google.com/uc?export=download&id=14wBzJRcY-j7pBs2H3SScWiHycHhbnQ2M"}]
+    short:{
+      es:"De la lluvia de Londres a la noche de Singapur. ¿Prefieres apurar el agarre o salir de lado?",
+      en:"From rainy London to Singapore by night, will you hold the racing line or slide through the turn?"
+    },
+    long:{
+      es:"Elige el Falcata II para enlazar derrapes o el Kestrel GT2 para mantener el agarre. Corre contra cinco rivales en Londres y Singapur, de día, al atardecer o de noche. En contrarreloj, el fantasma de tu mejor vuelta te enseña en qué curva puedes ganar tiempo.",
+      en:"Pick the Falcata II to chain drifts or the Kestrel GT2 for grip. Race five rivals in London and Singapore by day, at dusk or at night. In Time Trial, chase your best lap’s ghost to see where you can gain time."
+    },
+    details:{
+      es:["2 circuitos","2 coches","3 dificultades","Contrarreloj con fantasma","Teclado y mando","9 idiomas"],
+      en:["2 circuits","2 cars","3 difficulty levels","Time Trial with ghost","Keyboard and controller","9 languages"]
+    },
+    platform:{es:"Demo · Windows",en:"Demo · Windows"},
+    note:{
+      es:"Demo gratuita para Windows en itch.io · ZIP de 160 MB. El juego completo sigue en desarrollo.",
+      en:"Free Windows demo on itch.io · 160 MB ZIP. The full game is in development."
+    },
+    releases:[]
   },
   {
     id:"linea",title:"Linea Sol: Arcade Racing",genre:"racing",status:"soon",featured:true,
@@ -36,6 +46,22 @@ window.PORTFOLIO = [
     platform:{es:"PC · Windows",en:"PC · Windows"},
     note:{es:"Arte de título de la versión 0.23.4 y capturas reales de versiones anteriores. Lanzamiento comercial previsto para PC; no hay fecha confirmada.",en:"Title artwork from version 0.23.4 and actual screenshots from earlier builds. A commercial PC launch is planned; no date has been confirmed."},
     releases:[]
+  },
+  {
+    id:"distrito", title:"Distrito Financiero", genre:"jrpg", status:"available", featured:false,
+    image:"assets/distrito-combate.webp", images:[
+      {src:"assets/distrito-combate.webp",es:"Combate por turnos",en:"Turn-based combat"},
+      {src:"assets/distrito-ciudad.webp",es:"Exploración del distrito",en:"Exploring the district"},
+      {src:"assets/distrito-interior.webp",es:"Interiores y terminales",en:"Interiors and terminals"},
+      {src:"assets/distrito-cover.webp",es:"Portada",en:"Cover art"}
+    ],
+    short:{es:"Una sátira RPG sobre las finanzas y la burocracia en una ciudad pixel art.",en:"A satirical pixel-art RPG about finance and bureaucracy."},
+    long:{es:"Un contrato de trabajo aparentemente corriente te lleva a recorrer una ciudad dominada por el poder financiero. Explora sus oficinas, descubre personajes singulares y enfrenta enemigos insólitos en un RPG de combate por turnos, con humor y crítica social.",en:"A seemingly ordinary job draws you into a city governed by financial power. Explore corporate offices, meet unusual characters and battle unlikely enemies in a turn-based RPG with humor and social satire."},
+    details:{es:["Combate por turnos","Pixel art","Dos finales","Versión 4.0.2 · HTML"],en:["Turn-based combat","Pixel art","Two endings","Version 4.0.2 · HTML"]},
+    platform:{es:"Navegador · Windows · Android",en:"Browser · Windows · Android"},
+    note:{es:"Capturas de la edición remasterizada. La versión HTML 4.0.2 está disponible gratis en Google Drive.",en:"Screenshots from the remastered edition. The version 4.0.2 HTML download is available for free on Google Drive."},
+    itch:"https://alvarorpg.itch.io/distrito-financiero", trailer:"https://youtu.be/3JRIhJAByaY?is=YLY3Of5ouQv8O5cW",
+    releases:[{platform:"HTML · Google Drive",version:"4.0.2",url:"https://drive.google.com/uc?export=download&id=14wBzJRcY-j7pBs2H3SScWiHycHhbnQ2M"}]
   },
   {
     id:"neon",title:"Calle de Neón",genre:"jrpg",status:"dev",
@@ -101,32 +127,6 @@ window.PORTFOLIO = [
     note:{
       es:"Exploración de la versión 0.9.6.1 y combate de la 0.9.5. La edición web original sigue disponible en la ficha de Distrito Financiero.",
       en:"Exploration from build 0.9.6.1 and combat from 0.9.5. You can still find the original web edition under Distrito Financiero."
-    },
-    releases:[]
-  },
-  {
-    id:"linea2", title:"Línea Sol 2", genre:"racing", status:"dev", featured:false,
-    image:"assets/linea2-singapur.webp", images:[
-      {src:"assets/linea2-singapur.webp",es:"Curva junto a las gradas de Singapur de noche",en:"A night bend by the grandstands in Singapore"},
-      {src:"assets/linea2-londres.webp",es:"Asfalto mojado junto a la fuente de Londres",en:"Wet tarmac by the fountain in London"},
-      {src:"assets/linea2-monaco.webp",es:"Recta de Mónaco entre palmeras a plena luz del día",en:"A palm-lined straight in Monaco in daylight"}
-    ],
-    short:{
-      es:"De la lluvia de Londres a la noche de Singapur. ¿Prefieres apurar el agarre o salir de lado?",
-      en:"From rainy London to Singapore by night, will you hold the racing line or slide through the turn?"
-    },
-    long:{
-      es:"En Londres, una curva desemboca en la siguiente. Cruza el coche, mantén el ángulo y endereza sin rozar el muro para ganar impulso a la salida. En esta secuela de Linea Sol: Arcade Racing puedes elegir entre tres coches de derrape y tres de agarre. Sube al podio para abrir la siguiente copa o compite contra el fantasma de tu mejor vuelta.",
-      en:"In London, one corner leads straight into the next. Hold your drift and straighten out without brushing the wall for a burst of speed on exit. This sequel to Linea Sol: Arcade Racing gives you three drift cars and three grip cars. Earn a podium finish to unlock the next cup or chase the ghost of your fastest lap."
-    },
-    details:{
-      es:["12 circuitos","6 coches","4 copas","Contrarreloj con fantasma","Cambio manual opcional","9 idiomas"],
-      en:["12 circuits","6 cars","4 cups","Time trials with a ghost","Optional manual shifting","9 languages"]
-    },
-    platform:{es:"PC · Windows (en desarrollo)",en:"PC · Windows (in development)"},
-    note:{
-      es:"Vistas del selector de circuitos de la versión 0.14. Descubre el primer juego de la serie en la ficha de Linea Sol: Arcade Racing para PC.",
-      en:"Track previews from the circuit selection menu in build 0.14. For a look at the first game in the series, see Linea Sol: Arcade Racing for PC."
     },
     releases:[]
   }
